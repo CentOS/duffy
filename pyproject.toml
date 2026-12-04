@@ -46,7 +46,7 @@ SQLAlchemy = {version = "<3,>=2.0.5", extras=["asyncio"], optional = true}
 alembic = {version = "^1.7.5", optional = true}
 bcrypt = {version = "<6.0.0,>=3.2", optional = true}
 fastapi = {version = "<0.166,>=0.93", optional = true}
-uvicorn = {version = "<0.55.0,>=0.15", optional = true}
+uvicorn = {version = "<0.56,>=0.15", optional = true}
 Jinja2 = {version = "<4,>=3.0.3", optional = true}
 ansible-runner = [
     { version = "<2.4,>=2.1.1", python = "~3.8", optional = true },
@@ -54,7 +54,7 @@ ansible-runner = [
 ]
 asyncpg = {version = "<0.33.0,>=0.25", optional = true}
 celery = {version = "<6,>=5.2.1", extras = ["redis"], optional = true}
-httpx = {version = "<0.29.0,>=0.18.2", optional = true}
+httpx = {version = "<0.29.1,>=0.18.2", optional = true}
 ipython = {version = "<10.0.0,>=7.29.0", optional = true}
 jmespath = {version = "<2.0.0,>=0.10", optional = true}
 pottery = {version = "<4.0.0,>=3.0.0", optional = true}
@@ -84,7 +84,7 @@ ansible-runner = [
     { version = "<2.4,>=2.1.1", python = "~3.8", optional = true },
     { version = "<3.0,>=2.4", python = ">=3.9,<4", optional = true },
 ]
-httpx = "<0.29.0,>=0.18.2"
+httpx = "<0.29.1,>=0.18.2"
 jmespath = "<2.0.0,>=0.10"
 poetry = [
     { version = "<2.0.0,>=1.2.0", python = "~3.8" },
