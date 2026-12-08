@@ -7521,15 +7521,15 @@ async = ["aiofiles (>=23.0)", "pytest-asyncio (>=1.4)"]
 
 [[package]]
 name = "pytest-postgresql"
-version = "10.0.0"
+version = "11.0.0"
 description = "Postgresql fixtures and fixture factories for Pytest."
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 markers = "python_version >= \"3.11\""
 files = [
-    {file = "pytest_postgresql-10.0.0-py3-none-any.whl", hash = "sha256:447c81c7d389ba0f6209cecba37e5ee2ff14127058ed491a3c831f6744d7fe94"},
-    {file = "pytest_postgresql-10.0.0.tar.gz", hash = "sha256:fff4ccd1edd8131ae528fc6236eb11c3502678a2870624fb0ea304e6268dee8d"},
+    {file = "pytest_postgresql-11.0.0-py3-none-any.whl", hash = "sha256:1bc008d64ee6344aa1c6ec8036b00be25c41d83fbb056d11e88b265b6c30ca6e"},
+    {file = "pytest_postgresql-11.0.0.tar.gz", hash = "sha256:e41dc36787b98a0522988e85199df587c7cca8be6dcc554e4e86ad5f4099d5e9"},
 ]
 
 [package.dependencies]
@@ -9791,4 +9791,4 @@ tasks = ["Jinja2", "aiodns", "ansible-runner", "ansible-runner", "celery", "jmes
 [metadata]
 lock-version = "2.1"
 python-versions = "<4.0,>=3.8"
-content-hash = "620d4d54391645be479a852ca419ba42ca4e0d52795b30fd7718abb94464be33"
+content-hash = "658d008a68876b5b2d26df2c2124513eca5608e729b14469e6a796e77930ade1"
